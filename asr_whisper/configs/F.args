@@ -1,0 +1,1 @@
+--steps 3500 --timestamps 1 --audio 8k_aug --prompt_p 0 --eval_sets E1dev,E1test,E2,E4 --hours 455 --ratio 0.5 --std_p 0.5 --eval_std 1 --std_sets E1dev,E2

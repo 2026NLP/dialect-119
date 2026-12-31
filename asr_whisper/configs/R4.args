@@ -1,0 +1,1 @@
+--hours 150 --steps 1000 --timestamps 1 --ratio __BEST_RATIO__ --audio __BEST_AUDIO__ --prompt_p 0.5 --eval_prompt 0,1
