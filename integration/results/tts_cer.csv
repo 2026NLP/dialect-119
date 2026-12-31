@@ -1,0 +1,7 @@
+﻿model,set,n,cer
+base,tts_16k,236,0.1123
+base,tts_48k,236,0.1069
+base,tts_48k_slow,236,0.1102
+jeolla,tts_16k,236,0.0946
+jeolla,tts_48k,236,0.0939
+jeolla,tts_48k_slow,236,0.0944

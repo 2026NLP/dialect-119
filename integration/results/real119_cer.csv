@@ -1,0 +1,7 @@
+﻿model,set,cer_정리전,cer,cer_중앙값,반복정리_발화비율
+base,real_gwangju,0.2985,0.2769,0.193,0.0112
+base,real_seoul,0.1793,0.1804,0.125,0.0149
+base,real_gwangju_dialect,0.3462,0.3469,0.2353,0.0134
+jeolla,real_gwangju,0.8481,0.2487,0.0952,0.0533
+jeolla,real_seoul,0.8225,0.22,0.1,0.0565
+jeolla,real_gwangju_dialect,0.7337,0.2081,0.125,0.0565
