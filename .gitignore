@@ -1,0 +1,39 @@
+# ===== 데이터: AI Hub 재배포 금지 =====
+data/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.zip
+*.tar
+*.tar.gz
+
+# 119 전사문이 들어간 결과 (원본 문장이 그대로 들어 있음)
+results/**/*.jsonl
+eval/
+*.jsonl
+
+# ===== 모델 가중치: 용량 초과 =====
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.onnx
+checkpoint-*/
+
+# ===== 비밀 정보 =====
+.env
+*.key
+hf_token*
+*.token
+credentials*.json
+
+# ===== 환경 =====
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
